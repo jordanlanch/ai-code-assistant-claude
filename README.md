@@ -1,5 +1,7 @@
 # AI Code Assistant with Claude API
 
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/ai-code-assistant-claude.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+
 An intelligent command-line tool that uses Claude AI to analyze, explain, and generate code.
 
 ## Features
